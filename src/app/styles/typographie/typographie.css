@@ -1,0 +1,10 @@
+@import url(font_import.css);
+
+
+h1 {
+    font-family: 'LibertinusSans';
+}
+
+body {
+    font-family: 'Inter';
+}
