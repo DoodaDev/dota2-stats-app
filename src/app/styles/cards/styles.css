@@ -1,0 +1,10 @@
+.matchCard {
+    max-width: max-content;
+    padding: 1rem;
+    background-color:#020E11;
+    color: #ffff;
+    border-radius: 10px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #51668c;
+}

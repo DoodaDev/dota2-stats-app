@@ -30,13 +30,15 @@ export default function MatchDataView () {
 
     return (
         <>
-            <h1>Dota 2 Match Analysis</h1>
-    <p>Match Id: {data.match_id}</p>
-    <p>Match Duration: {data.duration/60}</p>
-    <p>Match Dire: {data.barracks_status_dire}</p>
-    <p>Match Radiant: {data.barracks_status_radiant}</p>
-    <p>Who took first Tower ? {data.objectives[1].unit}</p>
-    </>
+        <div className='matchCard'>
+          <h1>Dota 2 Match Analysis</h1>
+          <p>Match Id: {data.match_id}</p>
+          <p>Match Duration: {data.duration/60}</p>
+          <p>Match Dire: {data.barracks_status_dire}</p>
+          <p>Match Radiant: {data.barracks_status_radiant}</p>
+          <p>Who took first Tower ? {data.objectives[1].unit}</p>
+        </div>
+        </>
     )
 
 }
